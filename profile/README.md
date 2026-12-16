@@ -12,5 +12,4 @@ Cool people making cool things.
 
 ## Philosophy
 
-**Ship systems you can prove.**  
-If it can’t be reproduced, it can’t be trusted.
+none, really.
